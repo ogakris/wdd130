@@ -121,6 +121,7 @@ p {
     height: 200px;
     object-fit: cover;
     display: block;
+    grid-template-columns: 1fr;
 }
 
 /* General Section Styling */
