@@ -116,6 +116,11 @@ p {
     margin: 0 0 10px 10px;
     border: 2px solid white;
 }
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
 
 /* General Section Styling */
 section {
