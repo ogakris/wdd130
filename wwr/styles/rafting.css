@@ -490,3 +490,14 @@ section h2 {
         margin-bottom: 20px;
     }
 }
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.trips-grid .trip {
+    min-width: 0;
+}
