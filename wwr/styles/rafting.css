@@ -489,6 +489,10 @@ section h2 {
     .employee-profiles figure {
         margin-bottom: 20px;
     }
+
+    .trips-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .trips-grid {
@@ -526,4 +530,21 @@ section h2 {
 
 .trip-table tr:nth-child(even) {
     background-color: #f2f2f2;
+}
+
+.trips-intro {
+    text-align: center;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.trips-intro h1 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.trips-intro p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
 }
